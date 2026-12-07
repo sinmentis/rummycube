@@ -95,6 +95,12 @@ Want to see the game without a second browser? In the create-game form, pick
 **"0 · solo test"** as the number of players — it starts a real single-player
 match you can play on your own.
 
+## Support
+
+If RummyCube is useful to you, you can buy me a coffee on Ko-fi.
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/sinmentis)
+
 ## Credits
 
 Bootstrapped from [ilov3/rummikub](https://github.com/ilov3/rummikub). Thanks to the original author.
